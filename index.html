@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-kit="piscina">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Calculadora de Piscina: Litros, m³ e Dosagem de Cloro | Piscina Clara</title>
+  <meta name="description" content="Calcule quantos litros e m³ tem sua piscina (retangular, redonda ou oval) e descubra a dosagem exata de cloro granulado, algicida e clarificante por volume.">
+  <meta name="robots" content="index,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Calculadora de Volume de Piscina e Dosagem de Cloro | Piscina Clara">
+  <meta property="og:description" content="Calcule litros, m³, tempo para encher e dosagem de cloro, algicida e clarificante em segundos. Grátis e sem cadastro.">
+  <meta property="og:url" content="https://ferramentasonline.site/piscina/">
+  <link rel="canonical" href="https://ferramentasonline.site/piscina/">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFFFF">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#2B2D30">
+  <meta name="generator" content="Kit Claro 2.0.0">
+  <link rel="icon" href="/piscina/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <script>(function(){var d=document.documentElement,m;try{m=localStorage.getItem('ct-theme')||localStorage.getItem('porcento-theme')||localStorage.getItem('recibo-theme')}catch(e){}if(m!=='light'&&m!=='dark'){m=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';d.dataset.ctThemeMode='auto'}else d.dataset.ctThemeMode=m;d.dataset.ctTheme=m})()</script>
+  <link rel="stylesheet" href="/cetrel/tokens.css?v=2.0.0">
+  <link rel="stylesheet" href="/kit.css?v=2.0.0">
+  <link rel="stylesheet" href="/piscina/app.css?v=2.0.0">
+  <script src="/cetrel/cetrel.js?v=2.0.0" defer></script>
+  <script src="/kit.js?v=2.0.0" defer></script>
+  <script src="/piscina/visual.js?v=2.0.0" defer></script>
+  <script src="/piscina/app.js?v=2.0.0" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Piscina Clara",
+    "url": "https://ferramentasonline.site/piscina/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Web",
+    "inLanguage": "pt-BR",
+    "description": "Calculadora gratuita para estimar volume de piscina em litros e m³ (retangular, redonda ou oval) e dosagem de cloro, algicida e clarificante.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" }
+  }
+  </script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<header class="top no-print"><div class="wrap">
+  <a class="brand" href="/piscina/"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 15.5c1.8-1.4 3.4-1.4 5.2 0s3.4 1.4 5.2 0 3.4-1.4 5.2 0 2.4.9 2.4.9v2.4s-1 .5-2.4-.9-3.4-1.4-5.2 0-3.4 1.4-5.2 0-3.4-1.4-5.2 0zM3 10.5c1.8-1.4 3.4-1.4 5.2 0s3.4 1.4 5.2 0 3.4-1.4 5.2 0 2.4.9 2.4.9v2.4s-1 .5-2.4-.9-3.4-1.4-5.2 0-3.4 1.4-5.2 0-3.4-1.4-5.2 0z" fill="currentColor"/></svg></span><span>Piscina Clara</span></a>
+  <nav aria-label="Navegação">
+    <a href="#guias">Guias</a>
+    <a href="/">Ferramentas</a>
+    <ct-theme-toggle></ct-theme-toggle>
+  </nav>
+</div></header>
+
+<main id="conteudo" class="wrap">
+  <div class="intro">
+    <h1>Calculadora de Piscina: Litros e Cloro</h1>
+    <p>Calcule o volume em litros/m³ e a dosagem certa de cloro, algicida e clarificante.</p>
+  </div>
+
+  <section class="bench" id="calculadora" aria-label="Calculadora de piscina">
+    <div class="bench-mode">
+      <ct-segmented id="modo" raised value="volume" label="Modo de cálculo">
+        <option value="volume">Volume (litros)</option>
+        <option value="cloro">Dosagem de cloro</option>
+      </ct-segmented>
+    </div>
+
+    <div class="split">
+      <form class="form" onsubmit="return false;" novalidate>
+        <div id="panel-volume">
+          <div class="row2">
+            <ct-select id="p-formato" label="Formato da piscina" value="retangular">
+              <option value="retangular">Retangular</option>
+              <option value="redonda">Redonda</option>
+              <option value="oval">Oval</option>
+            </ct-select>
+            <ct-field id="p-prof" label="Profundidade média (m)" inputmode="decimal" autocomplete="off" placeholder="1,4"></ct-field>
+          </div>
+          <div class="row2" style="margin-top:16px">
+            <ct-field id="p-comp" label="Comprimento (m)" inputmode="decimal" autocomplete="off" placeholder="6"></ct-field>
+            <ct-field id="p-larg" label="Largura (m)" inputmode="decimal" autocomplete="off" placeholder="3"></ct-field>
+          </div>
+        </div>
+
+        <div id="panel-cloro" hidden>
+          <div class="row2">
+            <ct-field id="c-litros" label="Volume da piscina (litros)" inputmode="numeric" autocomplete="off" placeholder="25200"></ct-field>
+            <ct-select id="c-tipo" label="Tipo de tratamento" value="manutencao">
+              <option value="manutencao">Manutenção (4 g/mil L)</option>
+              <option value="choque">Supercloração (14 g/mil L)</option>
+              <option value="verde">Água verde (20 g/mil L)</option>
+            </ct-select>
+          </div>
+        </div>
+
+        <div class="actions">
+          <ct-button id="btn-ex" variant="primary" raised>Carregar exemplo</ct-button>
+          <ct-button id="btn-limpar" variant="ghost">Limpar</ct-button>
+        </div>
+      </form>
+
+      <div class="out" data-peek aria-live="polite">
+        <div id="fig" class="fig" aria-hidden="true"></div>
+        <p class="ans-big" id="res-main">—</p>
+        <p class="ans-sub" id="res-sub">Informe as medidas da piscina em metros para calcular o volume.</p>
+        <div class="res-grid" id="res-grid"></div>
+        <p class="note">Dosagens de referência para cloro granulado estabilizado. Confira sempre a concentração do fabricante e ajuste o pH (7,2–7,6) antes da aplicação.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="guides" id="guias">
+    <h2>Guias práticos para cuidar da piscina</h2>
+    <div class="glist">
+      <a class="gcard" href="/piscina/como-calcular-quantos-litros-tem-uma-piscina/">
+        <h3>Como calcular quantos litros tem uma piscina (retangular, redonda e oval)?</h3>
+        <p>Fórmulas para piscina retangular, redonda e oval + tabela pronta de litros dos tamanhos residenciais mais comuns.</p>
+      </a>
+      <a class="gcard" href="/piscina/quanto-de-cloro-colocar-na-piscina-por-litro/">
+        <h3>Quanto de cloro colocar na piscina por 1.000 litros?</h3>
+        <p>Tabela pronta de gramas de cloro para piscinas de 5.000 a 50.000 litros, pH ideal e horário correto de aplicação.</p>
+      </a>
+      <a class="gcard" href="/piscina/como-tratar-piscina-com-agua-verde-passo-a-passo/">
+        <h3>Como tratar piscina com água verde passo a passo?</h3>
+        <p>Ordem exata de aplicação (pH → algicida → cloro de choque → clarificante → aspirar drenando) para não errar.</p>
+      </a>
+      <a class="gcard" href="/piscina/quanto-tempo-demora-para-encher-uma-piscina-e-quanto-custa/">
+        <h3>Quanto tempo demora para encher uma piscina com mangueira?</h3>
+        <p>Estimativa de horas com mangueira doméstica (~15 L/min) vs. caminhão-pipa para piscinas de 5.000 a 40.000 litros.</p>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="bottom no-print"><div class="wrap">
+  <p><strong>Piscina Clara</strong> · Parte do <a href="/">Kit Claro — Ferramentas Online</a>. Cálculos no navegador, sem cadastro.</p>
+  <p class="links"><a href="/metragem/">Metragem Clara</a> · <a href="/concreto/">Concreto Claro</a> · <a href="/churrasco/">Churrasco Claro</a> · <a href="/energia/">Energia</a></p>
+</div></footer>
+</body>
+</html>
