@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Calculadora de Piscina: Litros, m³ e Dosagem de Cloro | Piscina Clara</title>
-  <meta name="description" content="Calcule quantos litros e m³ tem sua piscina (retangular, redonda ou oval) e descubra a dosagem exata de cloro granulado, algicida e clarificante por volume.">
+  <title>Calculadora de Volume da Piscina | Piscina Claro</title>
+  <meta name="description" content="Calcule o volume estimado da piscina em litros. Para tratar a água, siga o rótulo e confirme a dose conforme o produto e as condições da água.">
   <meta name="robots" content="index,follow">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
-  <meta property="og:title" content="Calculadora de Volume de Piscina e Dosagem de Cloro | Piscina Clara">
-  <meta property="og:description" content="Calcule litros, m³, tempo para encher e dosagem de cloro, algicida e clarificante em segundos. Grátis e sem cadastro.">
+  <meta property="og:title" content="Calculadora de Volume da Piscina | Piscina Claro">
+  <meta property="og:description" content="Calcule o volume estimado da piscina em litros. Para tratar a água, siga o rótulo e confirme a dose conforme o produto e as condições da água.">
   <meta property="og:url" content="https://ferramentasonline.site/piscina/">
   <link rel="canonical" href="https://ferramentasonline.site/piscina/">
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFFFF">
@@ -20,7 +20,7 @@
   <script>(function(){var d=document.documentElement,m;try{m=localStorage.getItem('ct-theme')||localStorage.getItem('porcento-theme')||localStorage.getItem('recibo-theme')}catch(e){}if(m!=='light'&&m!=='dark'){m=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';d.dataset.ctThemeMode='auto'}else d.dataset.ctThemeMode=m;d.dataset.ctTheme=m})()</script>
   <link rel="stylesheet" href="/cetrel/tokens.css?v=2.0.0">
   <link rel="stylesheet" href="/kit.css?v=2.0.0">
-  <link rel="stylesheet" href="/piscina/app.css?v=2.0.0">
+  <link rel="stylesheet" href="/piscina/app.css?v=2.0.1">
   <script src="/cetrel/cetrel.js?v=2.0.0" defer></script>
   <script src="/kit.js?v=2.0.0" defer></script>
   <script src="/piscina/visual.js?v=2.0.0" defer></script>
@@ -45,6 +45,38 @@
   <meta property="og:image:alt" content="Calculadora de Piscina — ferramenta online gratuita em ferramentasonline.site/piscina/">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://ferramentasonline.site/piscina/og-cover.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Como calcular o volume de uma piscina em litros?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Para uma piscina retangular, multiplique comprimento × largura × profundidade média; para uma redonda, use a área circular (π × raio²) × profundidade média; para uma oval, o app usa comprimento × largura × profundidade média × 0,785. Multiplique o resultado em m³ por 1.000 para obter litros. A estimativa não representa formas irregulares ou profundidade variável com precisão."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "A dose de cloro ou de outros produtos vale para qualquer piscina e marca?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. As taxas fixas exibidas pelo app não consideram a concentração/teor ativo, as instruções de cada rótulo nem as condições medidas da água; não são uma dose universal nem devem ser tratadas como instrução de aplicação. Siga o rótulo do produto e procure orientação técnica quando necessário. A função de dosagem precisa ser revisada antes de ser promovida."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O cálculo considera o formato real e a profundidade variável da piscina?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Só parcialmente. A ferramenta oferece formas retangular, redonda e oval e pede uma profundidade média única; não modela degraus, contornos irregulares nem mudanças de profundidade. Para piscina de forma composta, divida em seções simples ou confirme o volume com a documentação do fabricante/profissional."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#conteudo">Ir para o conteúdo</a>
@@ -60,7 +92,7 @@
 <main id="conteudo" class="wrap">
   <div class="intro">
     <h1>Calculadora de Piscina: Litros e Cloro</h1>
-    <p>Calcule o volume em litros/m³ e a dosagem certa de cloro, algicida e clarificante.</p>
+    <p>Calcule o volume em litros/m³ e uma estimativa inicial de cloro, algicida e clarificante.</p>
   </div>
 
   <section class="bench" id="calculadora" aria-label="Calculadora de piscina">
@@ -136,6 +168,14 @@
       </a>
     </div>
   </section>
+<section class="sec kc-faq no-print" id="faq" aria-labelledby="faq-t">
+  <h2 id="faq-t">Perguntas frequentes sobre volume de piscina</h2>
+  <div class="kc-faq-list">
+    <details><summary>Como calcular o volume de uma piscina em litros?</summary><p>Para uma piscina retangular, multiplique comprimento × largura × profundidade média; para uma redonda, use a área circular (π × raio²) × profundidade média; para uma oval, o app usa comprimento × largura × profundidade média × 0,785. Multiplique o resultado em m³ por 1.000 para obter litros. A estimativa não representa formas irregulares ou profundidade variável com precisão.</p></details>
+    <details><summary>A dose de cloro ou de outros produtos vale para qualquer piscina e marca?</summary><p>Não. As taxas fixas exibidas pelo app não consideram a concentração/teor ativo, as instruções de cada rótulo nem as condições medidas da água; não são uma dose universal nem devem ser tratadas como instrução de aplicação. Siga o rótulo do produto e procure orientação técnica quando necessário. A função de dosagem precisa ser revisada antes de ser promovida.</p></details>
+    <details><summary>O cálculo considera o formato real e a profundidade variável da piscina?</summary><p>Só parcialmente. A ferramenta oferece formas retangular, redonda e oval e pede uma profundidade média única; não modela degraus, contornos irregulares nem mudanças de profundidade. Para piscina de forma composta, divida em seções simples ou confirme o volume com a documentação do fabricante/profissional.</p></details>
+  </div>
+</section>
 </main>
 
 <footer class="bottom no-print"><div class="wrap">
